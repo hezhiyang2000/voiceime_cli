@@ -1,5 +1,4 @@
 pyaudio
 requests
-pyperclip
-pyautogui
-tomli
+openai>=1.57.3
+platformdirs>=4.3.6

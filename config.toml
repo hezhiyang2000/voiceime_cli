@@ -1,8 +1,3 @@
-[server]
-# Bind address/port for the singleton socket
-host = "127.0.0.1"
-port = 65432
-
 [recording]
 sample_rate = 16000
 chunk_size = 1024
@@ -10,12 +5,11 @@ channels = 1
 min_seconds = 0.5
 
 [api]
-# Required: put your OpenAI key here
-api_key = "YOUR_API_KEY"
-api_base = "https://api.openai.com/v1"
-api_timeout = 10
+api_key = "sk-pphhhyhilufimbbyzzxcngfufzhvbmsepkvdqgepbardlkwa"
+api_base = "https://api.siliconflow.cn/v1"
+api_timeout = 5
+model = "Qwen/Qwen3-Omni-30B-A3B-Instruct"
+prompt = "请把我发给你的语音转写为文字。"
 
 [behavior]
 beep = true
-clipboard = true
-type_keys = true

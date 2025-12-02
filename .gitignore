@@ -8,3 +8,23 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+# python venv
+.venv
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.log
+
+# Packaging artifacts
+*.egg-info/
+dist/
+build/
+
+# Local Python version management
+.python-version
