@@ -1,0 +1,21 @@
+[server]
+# Bind address/port for the singleton socket
+host = "127.0.0.1"
+port = 65432
+
+[recording]
+sample_rate = 16000
+chunk_size = 1024
+channels = 1
+min_seconds = 0.5
+
+[api]
+# Required: put your OpenAI key here
+api_key = "YOUR_API_KEY"
+api_base = "https://api.openai.com/v1"
+api_timeout = 10
+
+[behavior]
+beep = true
+clipboard = true
+type_keys = true
